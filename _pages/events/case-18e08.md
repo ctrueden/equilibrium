@@ -289,7 +289,7 @@ summary: >-
   ways both visible and invisible. Ozborn had new power humming in his mind and
   a devil's promise of a future debt hanging over him. Bec had traded away a
   celestial artifact and reclaimed a secret that could change the course of
-  their work entirely. Freki had three ravens where there should have been two.
+  their work entirely. Freki had a third raven connection where there should have been two.
   And somewhere in the Nine, a young warlock's soul had just been filed away.
   Haskel Grieve stood with his notebook open, Andalla stood with her question
   unanswered, and the snow continued to fall on all of them, quiet and
@@ -327,10 +327,10 @@ short_summary: >-
   surprise came when a third raven — one Freki had sensed watching from a fire
   escape throughout the ordeal — dropped to the street and transformed into the
   orc shaman [Andalla](../dossiers/andalla), who fixed the party with a sharp gaze and demanded to know
-  what Asmodeus had taken from them. The party stood battered and fundamentally
+  what Asmodeus had taken from them. The party stood battered and
   changed: Ozborn carried new psionic power and a devil's future debt, Bec had
   surrendered a celestial artifact to reclaim a world-altering secret, and Freki
-  now had three ravens where there should have been two. As snow continued to
+  now had connections to three ravens where there should have been two. As snow continued to
   fall quietly around them, Haskel's notebook lay open, Andalla's question hung
   unanswered, and the weight of every bargain struck settled over the group.
 classic_summary: >-
